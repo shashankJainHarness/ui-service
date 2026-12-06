@@ -1,0 +1,20 @@
+activity:
+  description: ""
+  id: pipelineLoopTest
+  inputs: {}
+  name: pipelineLoopTest
+  outputs: {}
+  pipeline:
+    pipeline: shashank/shashank/Approve
+    inputSet:
+      pipeline:
+        identifier: Approve
+        variables:
+          - name: loopingVar
+            type: String
+            value: shashank
+    branch: ""
+    connectorRef: ""
+    parentEntityConnectorRef: ""
+    parentEntityRepoName: ""
+    repoIdentifier: ""
