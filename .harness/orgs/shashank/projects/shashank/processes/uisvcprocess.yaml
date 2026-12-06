@@ -12,17 +12,17 @@ process:
         depends-on: []
         outputs: {}
         activities:
-          - activity: UISvcActivity
-            id: UISvcActivity
-            name: UISvcActivity
+          - activity: pipelineLoopTest
+            id: pipelineLoopTest
+            name: pipelineLoopTest
             description: ""
             depends-on: []
             targets:
               fields:
-                intVar:
+                test:
                   type: number
               values:
-                - intVar:
+                - test:
                     - 1
                     - 2
                     - 3
@@ -35,3 +35,11 @@ process:
                     - 10
                     - 11
                     - 12
+                    - 13
+                    - 14
+                    - 15
+                    - 16
+                    - 17
+                    - 18
+                    - 19
+                    - 20
