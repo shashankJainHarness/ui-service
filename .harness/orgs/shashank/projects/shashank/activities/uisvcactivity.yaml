@@ -5,4 +5,14 @@ activity:
   name: UISvcActivity
   outputs: {}
   manual:
-    tasks: []
+    tasks:
+      - id: t1
+        name: t1
+        required: true
+        description: ""
+        duration: 1d
+        userGroups:
+          - account._account_all_users
+        users: []
+        execute:
+          processes: none
